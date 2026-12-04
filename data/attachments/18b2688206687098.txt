@@ -1,3 +1,0 @@
-2026-12-02 23:35:44 [info     ] recording_started              session_id=524b4a01df6d session_name=test_session
-2026-12-02 23:35:44 [info     ] har_saved                      entries=0 path=recordings/test_session_524b4a01df6d.har
-2026-12-02 23:35:44 [info     ] recording_stopped              duration_s=0.0 entry_count=0 har_path=recordings/test_session_524b4a01df6d.har session_id=524b4a01df6d
