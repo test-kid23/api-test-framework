@@ -1,2 +1,0 @@
-2026-12-06 09:41:01 [info     ] har_saved                      entries=2 path=/tmp/tmp9o1ii6wf/test.har
-2026-12-06 09:41:01 [info     ] cases_generated                case_count=2 output_file=/tmp/tmp9o1ii6wf/Integration_Test_Suite.yaml skipped=0
