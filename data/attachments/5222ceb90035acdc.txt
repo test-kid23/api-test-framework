@@ -1,1 +1,0 @@
-2026-12-12 16:16:13 [info     ] file_parsed                    case_count=3 filename=test_auth.yaml suite_name=认证接口测试
