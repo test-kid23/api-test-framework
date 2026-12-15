@@ -1,0 +1,2 @@
+2026-12-15 20:59:46 [info     ] har_saved                      entries=2 path=/tmp/tmphfkc_aqr/test.har
+2026-12-15 20:59:46 [info     ] cases_generated                case_count=2 output_file=/tmp/tmphfkc_aqr/Integration_Test_Suite.yaml skipped=0
