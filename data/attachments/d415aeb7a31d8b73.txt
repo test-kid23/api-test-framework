@@ -1,3 +1,0 @@
-2026-12-23 08:03:22 [info     ] recording_started              session_id=30ca4f5d97ab session_name=test_session
-2026-12-23 08:03:22 [info     ] har_saved                      entries=0 path=recordings/test_session_30ca4f5d97ab.har
-2026-12-23 08:03:22 [info     ] recording_stopped              duration_s=0.0 entry_count=0 har_path=recordings/test_session_30ca4f5d97ab.har session_id=30ca4f5d97ab
