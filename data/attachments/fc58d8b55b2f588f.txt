@@ -1,3 +1,0 @@
-2026-12-31 08:48:38 [info     ] recording_started              session_id=c60b36a55a2c session_name=test_session
-2026-12-31 08:48:38 [info     ] har_saved                      entries=0 path=recordings/test_session_c60b36a55a2c.har
-2026-12-31 08:48:38 [info     ] recording_stopped              duration_s=0.0 entry_count=0 har_path=recordings/test_session_c60b36a55a2c.har session_id=c60b36a55a2c
