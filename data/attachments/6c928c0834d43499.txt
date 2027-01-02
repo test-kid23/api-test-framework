@@ -1,0 +1,3 @@
+2027-01-02 08:40:50 [info     ] recording_started              session_id=515a371d850b session_name=test_session
+2027-01-02 08:40:50 [info     ] har_saved                      entries=0 path=recordings/test_session_515a371d850b.har
+2027-01-02 08:40:50 [info     ] recording_stopped              duration_s=0.0 entry_count=0 har_path=recordings/test_session_515a371d850b.har session_id=515a371d850b

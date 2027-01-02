@@ -1,0 +1,1 @@
+2027-01-02 08:40:50 [warning  ] schema_infer_no_data           case_name=empty
